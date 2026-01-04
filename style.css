@@ -1,0 +1,38 @@
+body { background-color: #2e7d32; color: white; font-family: sans-serif; text-align: center; margin: 0; padding: 20px; user-select: none; }
+#game-container { background: rgba(0, 0, 0, 0.85); padding: 15px; border-radius: 15px; display: inline-block; width: 450px; position: relative; border: 2px solid #444; }
+
+#abilities-box, #challenge-box { position: absolute; top: 10px; width: 120px; background: rgba(0,0,0,0.9); padding: 10px; border-radius: 10px; font-size: 11px; text-align: left; border: 2px solid white; }
+#abilities-box { left: -140px; border-color: #2196f3; }
+#challenge-box { right: -140px; border-color: #ffeb3b; }
+
+.ability-btn { width: 100%; margin-bottom: 8px; padding: 10px; background: #222; color: white; border: 1px solid #2196f3; position: relative; overflow: hidden; cursor: pointer; font-size: 9px; border-radius: 4px; }
+.ability-btn.locked { opacity: 0.3; cursor: not-allowed; border-color: #555; }
+.unlock-at { display: block; font-size: 8px; color: #777; margin-top: 2px; }
+.active-ready { background: #2196f3 !important; box-shadow: 0 0 15px #2196f3; }
+.cooldown-overlay { position: absolute; bottom: 0; left: 0; width: 100%; height: 0%; background: rgba(255,0,0,0.4); transition: height 0.1s linear; }
+
+#difficulty-settings { margin-bottom: 10px; }
+.diff-btn { padding: 6px 12px; margin: 0 4px; cursor: pointer; border: none; border-radius: 4px; background: #555; color: white; font-weight: bold; }
+.diff-btn.active { background: #2196F3; }
+
+#pitch { position: relative; width: 400px; height: 300px; background: #388e3c; border: 5px solid white; margin: 10px auto; overflow: hidden; }
+#soccer-goal { position: absolute; top: 10px; left: 50px; width: 300px; height: 115px; border: 6px solid white; border-bottom: none; z-index: 2; }
+.net-pattern { width: 100%; height: 100%; background-image: linear-gradient(white 1px, transparent 1px), linear-gradient(90deg, white 1px, transparent 1px); background-size: 12px 12px; opacity: 0.2; }
+
+.goalie-pro { position: absolute; width: 60px; height: 90px; top: 60px; left: 170px; transition: all 0.25s ease-out; z-index: 5; }
+.head { width: 22px; height: 22px; background: #ffdbac; border-radius: 50%; border: 2px solid #333; margin: 0 auto; }
+.jersey { width: 34px; height: 40px; background: #d32f2f; border: 2px solid #333; margin: -2px auto; border-radius: 4px; text-align: center; color: white; font-weight: bold; padding-top: 4px; font-size: 14px; }
+.arm { width: 25px; height: 8px; background: #ffdbac; border: 2px solid #333; position: absolute; top: 25px; border-radius: 5px; }
+.left-arm { left: -15px; transform: rotate(-20deg); }
+.right-arm { right: -15px; transform: rotate(20deg); }
+
+#ball { position: absolute; bottom: 20px; left: 185px; font-size: 30px; z-index: 10; transition: none; }
+
+.meter-bg { width: 300px; height: 12px; background: #111; margin: 4px auto; position: relative; border-radius: 10px; border: 1px solid white; overflow: hidden; }
+.pointer { width: 6px; height: 100%; background: #ffeb3b; position: absolute; }
+#power-fill { width: 0%; height: 100%; background: linear-gradient(to right, #4caf50, #ffeb3b, #f44336); }
+
+.particle { position: absolute; width: 6px; height: 6px; border-radius: 50%; pointer-events: none; z-index: 20; }
+.challenge.completed { color: #4caf50; font-weight: bold; }
+#challenge-timer { font-size: 10px; text-align: center; color: #ffeb3b; }
+#shoot-btn { background: #2196f3; color: white; padding: 12px; width: 200px; margin-top: 10px; cursor: pointer; border: none; border-radius: 5px; font-weight: bold; }

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Penalty Shootout - Full Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="abilities-box">
+            <h4>⚡ ABILITIES</h4>
+            <button id="btn-curve" class="ability-btn locked" onclick="activateAbility('curve')">
+                CURVE <span class="unlock-at">(3 Goals)</span>
+                <div class="cooldown-overlay" id="cd-curve"></div>
+            </button>
+            <button id="btn-zigzag" class="ability-btn locked" onclick="activateAbility('zigzag')">
+                ZIGZAG <span class="unlock-at">(7 Goals)</span>
+                <div class="cooldown-overlay" id="cd-zigzag"></div>
+            </button>
+            <button id="btn-power" class="ability-btn locked" onclick="activateAbility('power')">
+                POWER <span class="unlock-at">(12 Goals)</span>
+                <div class="cooldown-overlay" id="cd-power"></div>
+            </button>
+        </div>
+
+        <div id="challenge-box">
+            <h4>🎯 CHALLENGES</h4>
+            <div id="challenge-list"></div>
+            <hr>
+            <div id="challenge-timer">Resets in: <span id="time-left">00:00</span></div>
+        </div>
+
+        <h1>Penalty Shootout</h1>
+
+        <div id="difficulty-settings">
+            <button class="diff-btn" onclick="setDifficulty('Easy')">Easy</button>
+            <button class="diff-btn active" onclick="setDifficulty('Medium')">Medium</button>
+            <button class="diff-btn" onclick="setDifficulty('Hard')">Hard</button>
+        </div>
+
+        <div id="stats">Goals: <span id="score">0</span> | Lives: <span id="lives">5</span></div>
+        
+        <div id="pitch">
+            <div id="soccer-goal"><div class="net-pattern"></div></div>
+            <div id="goalie" class="goalie-pro">
+                <div class="head"><div class="eyes"></div></div>
+                <div class="jersey"><div class="number">1</div></div>
+                <div class="arms-container">
+                    <div class="arm left-arm"></div>
+                    <div class="arm right-arm"></div>
+                </div>
+            </div>
+            <div id="ball">⚽</div>
+            <div id="particle-container"></div>
+        </div>
+
+        <div class="meter-label">AIM:</div>
+        <div class="meter-bg"><div id="aim-pointer" class="pointer"></div></div>
+        <div class="meter-label">HEIGHT:</div>
+        <div class="meter-bg"><div id="height-pointer" class="pointer"></div></div>
+        <div class="meter-label">POWER:</div>
+        <div class="meter-bg"><div id="power-fill"></div></div>
+
+        <p id="message">Lock AIM!</p>
+        <button id="shoot-btn" onclick="handleInput()">LOCK & SHOOT</button>
+        <button id="resetBtn" style="display:none;" onclick="resetGame()">Play Again</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
